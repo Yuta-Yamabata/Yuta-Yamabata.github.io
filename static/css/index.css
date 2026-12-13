@@ -125,6 +125,35 @@ main.page-width { padding-bottom: 64px; }
 .content-section li a:hover { border-color: var(--blue); background: #f5f9fb; }
 .publications-section strong u { text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
+.publication-badge {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: .4em;
+  max-width: 100%;
+  margin-block: 4px;
+  padding: 3px 8px;
+  border: 1px solid #cddfe8;
+  border-radius: 4px;
+  background: #f3f8fa;
+  color: #365d70;
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: middle;
+}
+.publication-badge svg {
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+  margin-top: .175em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.publication-badge span { min-width: 0; }
+
 @media (max-width: 640px) {
   .page-width { width: calc(100% - 32px); }
   .profile { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 28px; padding-block: 36px; }
